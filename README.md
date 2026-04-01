@@ -1,7 +1,9 @@
-# Tracing-Emotion-in-EU-Foreign-Policy
+# Tracing Emotion in EU Foreign Policy Using EmoRoBERTa
 Pipeline for scraping EU foreign policy data and performing emotion analysis using the EmoRoBERTa processing model
 
-This repository contains code to scrape EU foreign policy documents from the EU's Consilium database, first scraping the URLs and then scraping the text within each URL as txt files. Each txt file includes the date-time, title, and text of the press release, statement, or announcement. The code also contains the pipeline for pre-processing and running this data through EmoRoBERTa, a large language model for emotion analysis. The code has various statistical analysis that can be used on the resulting emotion scores.
+This repository contains code to scrape EU foreign policy documents from the EU's Consilium database, first scraping the URLs and then scraping the text within each URL as txt files. Each txt file includes the date-time, title, and text of the press release, statement, or announcement. The code also contains the pipeline for pre-processing and running this data through EmoRoBERTa, a large language model for emotion analysis. 
+
+The code contains various statistical analysis that can be used on the resulting emotion scores. This analysis structure corresponds to the analytical structure detailed in Nielsen, S. J. (2025). "Emotional Catalysts in European Union Foreign Policy: An Analytical Structure for Tracing Emotional Expressions Illustrated by the Full-Scale Invasion of Ukraine." [Unpublished Manuscript].
 
 The initial URL of the code can be changed for any type of analysis, granted the necessary filters and time span are applied on the Consilium site. There is then instructions within the code on what needs to be changed for various analysis. 
 Please note that the Consilium website changes frequently, and the embedded functions to pull, ie, the date and titles may need updated.
